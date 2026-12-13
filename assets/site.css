@@ -605,5 +605,7 @@ td.in.cur, td.fr.cur { box-shadow: inset 0 0 0 4px var(--ac-bg); outline: 4px so
 .ch .g2lw { font-size: .9em; }
 @media (max-width: 520px) { .ch .g2lw { font-size: .75em; } }
 
-/* eduki-Übungsseite: Marke schwarz wie das dg-Logo */
-.lc1, .lc2 { color: #1d1d1f; } .lc2 { font-weight: 500; }
+/* eduki-Übungsseite: „Inklusive Lernpakete“ schwarz wie das dg-Logo, normal geschrieben,
+   nicht in Großbuchstaben, beide Wörter gleich stark (Wunsch Dennis 13.12.2026) */
+.school { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 16px; }
+.lc1, .lc2 { color: #1d1d1f; font-weight: 500; }
