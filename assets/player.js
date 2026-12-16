@@ -71,6 +71,6 @@
     pl.disabled = true; pl.style.opacity = '.4';
   };
   if ('mediaSession' in navigator && window.MediaMetadata) {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: nn + ' ' + t.p, artist: 'Lerncampus Wascherde', album: t.hp });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: nn + ' ' + t.p, artist: 'dg · Inklusive Lernpakete', album: t.hp });
   }
 })();
