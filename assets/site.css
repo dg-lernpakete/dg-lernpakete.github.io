@@ -1,4 +1,4 @@
-/* Lerncampus Wascherde – Übungen. Gemeinsame Gestaltung aller Seiten (wie die Startseite). */
+/* dg · Inklusive Lernpakete – Übungen. Gemeinsame Gestaltung aller Seiten (wie die Startseite). */
 :root {
   --ink: #1a1a1a;
   --syl: #767676;          /* zweite Silbenfarbe (grau) */
@@ -768,3 +768,5 @@ button .w > span, .btn .w > span, .play .w > span, .back .w > span { color: inhe
    nicht in Großbuchstaben, beide Wörter gleich stark (Wunsch Dennis 13.12.2026) */
 .school { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 16px; }
 .lc1, .lc2 { color: #1d1d1f; font-weight: 500; }
+/* Verbinden auf schmalen Bildschirmen: lange Wörter trennen statt abschneiden (16.12.2026) */
+@media (max-width: 640px) { .mtc.eq { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 40px; } .mtc.eq .mi { font-size: 20px; } .mtc.eq .mic { min-width: 0; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; } }

@@ -1247,8 +1247,8 @@
 
   // ------------------------------------------------------------ Schatzsuche in Eisenbach (Plan mit Koordinaten)
   var ORT = [['schule', 'die Schule', 'an der Schule'], ['baecker', 'die Bäckerei', 'an der Bäckerei'], ['turm', 'der Stadtturm', 'am Stadtturm'],
-    ['kirche', 'die Stadtkirche', 'an der Stadtkirche'], ['hohhaus', 'das Stadtmuseum', 'am Stadtmuseum'], ['eis', 'das Eiscafé', 'am Eiscafé'], ['schloss', 'das Schloss Eisenbach', 'am Schloss Eisenbach']];
-  var ONAME = { schule: 'Schu|le', baecker: 'Bä|cke|rei', turm: 'Stadt|turm', kirche: 'Stadt|kir|che', hohhaus: 'Stadt|mu|se|um', eis: 'Eis|ca|fé', schloss: 'Schloss Ei|sen|bach' };
+    ['kirche', 'die Stadtkirche', 'an der Stadtkirche'], ['museum', 'das Stadtmuseum', 'am Stadtmuseum'], ['eis', 'das Eiscafé', 'am Eiscafé'], ['schloss', 'das Schloss Eisenbach', 'am Schloss Eisenbach']];
+  var ONAME = { schule: 'Schu|le', baecker: 'Bä|cke|rei', turm: 'Stadt|turm', kirche: 'Stadt|kir|che', museum: 'Stadt|mu|se|um', eis: 'Eis|ca|fé', schloss: 'Schloss Ei|sen|bach' };
   GEN.schatz = function () {
     var NX = 10, NY = 6, C = 64, OX = 54, OY = 452, W = OX + NX * C + 64, H = OY + 48, places = [], set = [];
     // Orte zufällig verteilen (jede Runde anders), nicht zu dicht beieinander
