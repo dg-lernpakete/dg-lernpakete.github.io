@@ -3672,6 +3672,18 @@ window.TRACKS = {
 "hp": "Zwei Jahre in Eisenbach",
 "ms": "DaZ 5 · Arbeitsheft Zwei Jahre in Eisenbach"
 },
+"dzzj07": {
+"f": "DaZ",
+"n": 7,
+"k": "read",
+"ts": "Probetest Hören",
+"p": "Probetest Hören",
+"a": "audio/DaZ_Zwei_Jahre_in_Eisenbach_Audio/07_Probetest_Hoeren.mp3",
+"h": "daz/zwei-jahre-in-eisenbach/",
+"hs": "Zwei Jahre in Eisenbach",
+"hp": "Zwei Jahre in Eisenbach",
+"ms": "DaZ 5 · Arbeitsheft Zwei Jahre in Eisenbach"
+},
 "d6rs01": {
 "f": "Deutsch",
 "n": 1,
